@@ -1,0 +1,4 @@
+feature gap = right - left
+feature heat = (surface - reference) * expansion
+criterion opening = gap - heat inside [9.90 mm, 10.10 mm]
+criterion face = right inside [99.20 mm, 100.50 mm]

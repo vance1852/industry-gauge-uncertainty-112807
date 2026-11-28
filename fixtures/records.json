@@ -1,0 +1,139 @@
+{
+  "certificates": [
+    {
+      "id": "A0",
+      "range": [
+        "-0.30",
+        "0.30"
+      ],
+      "unit": "mm",
+      "valid": [
+        0,
+        31
+      ],
+      "temperature": [
+        10,
+        30
+      ]
+    },
+    {
+      "id": "B0",
+      "range": [
+        "-0.05",
+        "0.05"
+      ],
+      "unit": "mm",
+      "valid": [
+        5,
+        30
+      ],
+      "temperature": [
+        10,
+        35
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "a",
+      "part": "P1",
+      "t": 12,
+      "surface": "24.0",
+      "left": [
+        "90.00",
+        "0.01",
+        "A0"
+      ],
+      "right": [
+        "100.11",
+        "0.01",
+        "A0"
+      ]
+    },
+    {
+      "id": "b",
+      "part": "P1",
+      "t": 18,
+      "surface": "36.0",
+      "left": [
+        "90.01",
+        "0.01",
+        "B0"
+      ],
+      "right": [
+        "100.01",
+        "0.01",
+        "B0"
+      ]
+    },
+    {
+      "id": "c",
+      "part": "P1",
+      "t": 20,
+      "surface": "24.0",
+      "left": [
+        "90.00",
+        "0.01",
+        "B0"
+      ],
+      "right": [
+        "100.31",
+        "0.01",
+        "B0"
+      ]
+    },
+    {
+      "id": "d",
+      "part": "P2",
+      "t": 17,
+      "surface": "22.0",
+      "left": [
+        "90.00",
+        "0.01",
+        "B0"
+      ],
+      "right": [
+        "100.00",
+        "0.01",
+        "B0"
+      ]
+    }
+  ],
+  "constants": {
+    "reference": {
+      "value": "20.0",
+      "unit": "degC"
+    },
+    "expansion": {
+      "value": "0.01",
+      "unit": "mm/deltaC"
+    }
+  },
+  "revision": {
+    "certificate": "A0",
+    "valid": [
+      0,
+      12
+    ],
+    "publishedAt": 22
+  },
+  "previous": [
+    {
+      "part": "P1",
+      "reading": "a",
+      "disposition": "accepted",
+      "criteria": [
+        "opening",
+        "face"
+      ]
+    },
+    {
+      "part": "P2",
+      "reading": "d",
+      "disposition": "accepted",
+      "criteria": [
+        "opening"
+      ]
+    }
+  ]
+}
