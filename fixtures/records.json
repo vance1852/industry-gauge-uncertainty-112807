@@ -135,5 +135,27 @@
         "opening"
       ]
     }
+  ],
+  "display": {
+    "openingDigits": 1,
+    "faceDigits": 2
+  },
+  "alternatives": [
+    {
+      "id": "e",
+      "part": "P1",
+      "t": 23,
+      "surface": "23.0",
+      "left": [
+        "90.00",
+        "0.01",
+        "B0"
+      ],
+      "right": [
+        "100.31",
+        "0.01",
+        "B0"
+      ]
+    }
   ]
 }
