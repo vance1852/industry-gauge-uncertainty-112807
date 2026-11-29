@@ -1,0 +1,16 @@
+{
+  "name": "shell-gauge-procedure",
+  "version": "0.1.0",
+  "private": true,
+  "description": "车载壳体量具规程：测量表达式的量纲编译、区间判定、记录冲突与校准修订追溯",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "compile": "node scripts/compile.mjs",
+    "test": "node --test",
+    "start": "node cli.mjs",
+    "verify": "node scripts/compile.mjs && node --test"
+  }
+}
